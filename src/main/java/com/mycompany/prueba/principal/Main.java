@@ -21,7 +21,6 @@ public class Main {
         System.out.println("              CRUD DE LUGARES");
         System.out.println("==============================================");
 
-
         // 1. LISTAR LUGARES
 
         System.out.println();
@@ -37,7 +36,6 @@ public class Main {
             System.out.println("----------------------------------------------");
         }
 
-
         // 2. AGREGAR LUGAR
 
         System.out.println();
@@ -51,7 +49,6 @@ public class Main {
         );
 
         lugarDAO.guardar(nuevoLugar);
-
 
         // 3. BUSCAR LUGAR
 
@@ -69,7 +66,6 @@ public class Main {
 
             System.out.println("Lugar no encontrado.");
         }
-
 
         // 4. ACTUALIZAR LUGAR
 
@@ -94,7 +90,6 @@ public class Main {
             System.out.println("No se encontró el lugar para actualizar.");
         }
 
-
         // 5. COMPROBAR ACTUALIZACIÓN
 
         System.out.println();
@@ -111,6 +106,28 @@ public class Main {
             System.out.println("No se encontró el lugar actualizado.");
         }
 
+        // 6. ELIMINAR LUGAR
+
+        System.out.println();
+        System.out.println("--------------- ELIMINAR LUGAR ----------------");
+
+        lugarDAO.eliminar(2);
+
+        // 7. COMPROBAR ELIMINACIÓN
+
+        System.out.println();
+        System.out.println("--------- COMPROBAR ELIMINACIÓN ----------------");
+
+        Lugar lugarEliminado = lugarDAO.buscarPorId(2);
+
+        if (lugarEliminado == null) {
+
+            System.out.println("El lugar fue eliminado correctamente.");
+
+        } else {
+
+            System.out.println("El lugar todavía existe.");
+        }
 
         // =====================================================
         //                 PRUEBAS DE USUARIOS
@@ -121,8 +138,7 @@ public class Main {
         System.out.println("              CRUD DE USUARIOS");
         System.out.println("==============================================");
 
-
-        // 6. LISTAR USUARIOS
+        // 8. LISTAR USUARIOS
 
         System.out.println();
         System.out.println("--------------- LISTAR USUARIOS --------------");
@@ -134,8 +150,7 @@ public class Main {
             System.out.println("----------------------------------------------");
         }
 
-
-        // 7. AGREGAR USUARIO
+        // 9. AGREGAR USUARIO
 
         System.out.println();
         System.out.println("--------------- AGREGAR USUARIO ---------------");
@@ -147,8 +162,7 @@ public class Main {
 
         usuarioDAO.guardar(nuevoUsuario);
 
-
-        // 8. BUSCAR USUARIO
+        // 10. BUSCAR USUARIO
 
         System.out.println();
         System.out.println("--------------- BUSCAR USUARIO ----------------");
@@ -167,8 +181,7 @@ public class Main {
             System.out.println("Usuario no encontrado.");
         }
 
-
-        // 9. ACTUALIZAR USUARIO
+        // 11. ACTUALIZAR USUARIO
 
         System.out.println();
         System.out.println("--------------- ACTUALIZAR USUARIO -------------");
@@ -183,8 +196,7 @@ public class Main {
                 usuarioActualizado
         );
 
-
-        // 10. COMPROBAR ACTUALIZACIÓN
+        // 12. COMPROBAR ACTUALIZACIÓN
 
         System.out.println();
         System.out.println("---------- COMPROBAR ACTUALIZACIÓN -------------");
@@ -203,16 +215,14 @@ public class Main {
             System.out.println("Usuario actualizado no encontrado.");
         }
 
-
-        // 11. ELIMINAR USUARIO
+        // 13. ELIMINAR USUARIO
 
         System.out.println();
         System.out.println("--------------- ELIMINAR USUARIO ----------------");
 
         usuarioDAO.eliminar("felipe_actualizado");
 
-
-        // 12. COMPROBAR ELIMINACIÓN
+        // 14. COMPROBAR ELIMINACIÓN
 
         System.out.println();
         System.out.println("--------- COMPROBAR ELIMINACIÓN ----------------");
@@ -232,7 +242,6 @@ public class Main {
                     "El usuario todavía existe."
             );
         }
-
 
         // =====================================================
         //                    FINAL
